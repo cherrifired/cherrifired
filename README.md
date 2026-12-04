@@ -1,5 +1,4 @@
-<img width="400" height="400" alt="tumblr_b3704ad83211f2f2965c972b8c34880e_6428d3b0_400" src="https://github.com/user-attachments/assets/d6ef1261-53f4-4905-820a-115c7d057610" />
-
+<img src="https://64.media.tumblr.com/d512a3ea7d9082f691bfb7d0b7497a12/ba42b8fd1151861d-dc/s400x600/31efa628a6a8adc49f1e1c06ae6de8c4ed63f058.gifv" alt="#my art from That Crow Down The Street Eating Gravel"/>
 by @crowdownthestreeteatinggravel on tumblr!
 
 
