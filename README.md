@@ -1,5 +1,8 @@
-<img src="https://64.media.tumblr.com/d512a3ea7d9082f691bfb7d0b7497a12/ba42b8fd1151861d-dc/s400x600/31efa628a6a8adc49f1e1c06ae6de8c4ed63f058.gifv" alt="#my art from That Crow Down The Street Eating Gravel"/>
-by @crowdownthestreeteatinggravel on tumblr!
+<img src="https://64.media.tumblr.com/d512a3ea7d9082f691bfb7d0b7497a12/ba42b8fd1151861d-dc/s400x600/31efa628a6a8adc49f1e1c06ae6de8c4ed63f058.gifv" alt="#my art from That Crow Down The Street Eating Gravel"/> by @crowdownthestreeteatinggravel on tumblr! 
+
+
+<img width="626" height="286" alt="image" src="https://github.com/user-attachments/assets/d980db40-f3f7-475c-83e1-c3addc2c41b6" />
+awe we so cute
 
 
 <!--
