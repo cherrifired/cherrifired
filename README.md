@@ -14,7 +14,7 @@
   awe we so cute
 
 
-<img width="300" height="72" alt="image" src="https://github.com/user-attachments/assets/71cbfbbf-dd8f-4ed2-9928-02856e7c7288" /><img width="320" height="64" alt="image" src="https://github.com/user-attachments/assets/a08bbc68-1cf9-47c6-b024-49dc846ec98b" /><img width="300" height="72" alt="image" src="https://github.com/user-attachments/assets/2fdd492b-b1c7-4c30-9f82-dd8b39232ebc" />
+<img width="280" height="72" alt="image" src="https://github.com/user-attachments/assets/71cbfbbf-dd8f-4ed2-9928-02856e7c7288" /><img width="320" height="64" alt="image" src="https://github.com/user-attachments/assets/a08bbc68-1cf9-47c6-b024-49dc846ec98b" /><img width="280" height="72" alt="image" src="https://github.com/user-attachments/assets/2fdd492b-b1c7-4c30-9f82-dd8b39232ebc" />
 
 
 
