@@ -16,7 +16,7 @@
 
 <img width="250" height="72" alt="image" src="https://github.com/user-attachments/assets/71cbfbbf-dd8f-4ed2-9928-02856e7c7288" /><img width="320" height="64" alt="image" src="https://github.com/user-attachments/assets/a08bbc68-1cf9-47c6-b024-49dc846ec98b" /><img width="250" height="72" alt="image" src="https://github.com/user-attachments/assets/2fdd492b-b1c7-4c30-9f82-dd8b39232ebc" />
 
-
+![](https://komarev.com/ghpvc/?username=cherrifired&color=ff69b4)
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
